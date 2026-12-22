@@ -3,7 +3,8 @@
 Writes exactly one sentence (151 characters, inside the 1-200
 gate) to /output/entry.txt. The joke is the filing system: the
 reply was composed, approved with a nod, and archived as sent
-by a brain that has run the same scam since 2019.
+by a brain that has run the same scam since 2019. Revised
+after a local run to keep the sentence at 151 characters.
 """
 
 import os
